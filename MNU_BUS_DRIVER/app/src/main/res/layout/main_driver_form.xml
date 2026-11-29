@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/driver_back"
+    tools:context=".Main_DRIVER_FOrm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="250dp"
+            android:layout_height="300dp"
+            android:layout_gravity="top"
+            android:layout_weight="5"
+            app:srcCompat="@drawable/mnu"
+            tools:ignore="ImageContrastCheck" />
+
+        <EditText
+            android:id="@+id/server_ip"
+            android:layout_width="fill_parent"
+            android:layout_height="0dp"
+            android:autofillHints="ID를 입력하세요"
+            android:background="#C8000000"
+            android:hint="서버의 IP를 입력하세요"
+            android:inputType="textCapWords"
+            android:minHeight="48dp"
+            android:padding="10dp"
+            android:textColor="#ffffff"
+            android:textColorHint="#999999" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="265dp"
+            android:layout_weight="5" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="5"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/T1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="#79FBFBFB"
+                android:text="버스기사 인증이 필요합니다."
+                android:textColor="#000000"
+                android:textSize="21sp"
+                tools:ignore="TextContrastCheck" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="100dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+                <Button
+                    android:id="@+id/mnu_login"
+                    android:layout_width="210dp"
+                    android:layout_height="115dp"
+                    android:layout_gravity="center"
+                    android:text="버스기사 인증하기"
+                    android:textSize="18sp"
+                    app:backgroundTint="#4CAF50" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
+

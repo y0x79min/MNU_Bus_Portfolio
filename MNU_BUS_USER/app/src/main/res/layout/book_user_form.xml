@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="109dp"
+        tools:layout_editor_absoluteY="55dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="#77E87D"
+            android:clickable="false"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="109dp"
+            tools:layout_editor_absoluteY="55dp">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="#0077E87D"
+                app:srcCompat="@drawable/h_logo"
+                android:contentDescription="TODO" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#B1E3C3"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="109dp"
+            tools:layout_editor_absoluteY="55dp">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="10dp" />
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="  날짜선택"
+                android:textColor="#303030"
+                android:textSize="18dp"/>
+
+            <TextView
+                android:id="@+id/nowT"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="#5CFFFFFF"
+                android:gravity="center|left"
+                android:onClick="showDatePicker"
+                android:text="0000.  00.  00."
+                android:textColor="#605F5F"
+                android:textSize="30dp"
+                app:drawableTint="#FAFFFFFF" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="20dp" />
+
+            <RadioGroup
+                android:id="@+id/radioG"
+                android:layout_width="69dp"
+                android:layout_height="72dp">
+
+                <RadioButton
+                    android:id="@+id/등교"
+                    android:layout_width="197dp"
+                    android:layout_height="wrap_content"
+                    android:text="등교" />
+
+                <RadioButton
+                    android:id="@+id/하교"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="하교"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+            </RadioGroup>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="50dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal">
+
+                <Space
+                    android:layout_width="10dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="0" />
+
+                <LinearLayout
+                    android:layout_width="140dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textView10"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="노선"
+                        android:textColor="#303030"
+                        android:textSize="16dp" />
+
+                    <TextView
+                        android:id="@+id/go_select"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0"
+                        android:background="#5CFFFFFF"
+                        android:gravity="center"
+                        android:onClick="showGoSelectLoc"
+                        android:text="등하교 체크 후에\n 노선을 선택하세요"
+                        android:textColor="#575659"
+                        android:textSize="30dp" />
+
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="10dp"
+                    android:layout_height="100dp" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_weight="0" />
+
+            <Button
+                android:id="@+id/BookOK"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="예약"
+                android:textSize="20dp"
+                app:backgroundTint="#4CC62F" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

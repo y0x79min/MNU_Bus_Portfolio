@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.mnu_bus_driver">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MNU_BUS_DRIVER">
+        <activity
+            android:name=".Main_DRIVER_FOrm"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <activity android:name=".Login_DRIVER_Form"></activity>
+        <activity android:name=".Menu_DRIVER_Form"></activity>
+        <activity android:name=".BusSet_DRIVER_Form"></activity>
+        <activity android:name=".Busing_DRIVER_Form"></activity>
+        <activity android:name=".select_loc_driver" android:theme="@android:style/Theme.Dialog" />
+    </application>
+
+    <uses-permission android:name="android.permission.INTERNET"/> //컴터랑 연결
+
+    <!-- 위치값 받아오는데 필요함 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+</manifest>
